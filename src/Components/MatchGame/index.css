@@ -1,0 +1,131 @@
+/* ✅ Base container */
+.bg-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-bg.png');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ffffff;
+  font-family: 'Roboto';
+}
+
+/* ✅ The big image to match */
+.match-image {
+  width: 300px;
+  height: 300px;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ✅ Tabs container */
+.tabs-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 25px;
+  gap: 25px;
+}
+
+/* ✅ Thumbnails container */
+.thumbnails-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style-type: none;
+  padding-left: 0;
+  gap: 15px;
+  margin-top: 25px;
+  max-width: 700px;
+}
+
+/* ✅ Thumbnail button */
+.thumbnail-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+/* ✅ Thumbnail image */
+.thumbnail-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 10px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.thumbnail-img:hover {
+  transform: scale(1.1);
+}
+
+/* ✅ Active Tab style (highlighted) */
+.tab-button {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s ease-in;
+}
+
+.active-tab {
+  border-bottom: 2px solid #fec653; /* yellow underline for active */
+}
+
+/* ✅ ScoreCard container */
+.score-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 60px;
+}
+
+.trophy {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+}
+
+.play-again {
+  display: flex;
+  align-items: center;
+  background-color: #fec653;
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.reset-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+/* ✅ Responsive Design */
+@media screen and (max-width: 768px) {
+  .match-image {
+    width: 220px;
+    height: 220px;
+  }
+
+  .thumbnail-img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .tabs-container {
+    gap: 15px;
+  }
+}

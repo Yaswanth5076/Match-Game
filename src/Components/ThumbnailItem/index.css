@@ -1,0 +1,44 @@
+/* ✅ Thumbnail list item */
+.thumbnail {
+  list-style-type: none;
+}
+
+/* ✅ Thumbnail button */
+.thumbnail-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  padding: 0;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* ✅ Thumbnail image */
+.thumbnail-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+/* ✅ Hover effect: subtle zoom and shadow */
+.thumbnail-btn:hover .thumbnail-image {
+  transform: scale(1.1);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* ✅ Responsive layout */
+@media screen and (max-width: 768px) {
+  .thumbnail-image {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .thumbnail-image {
+    width: 65px;
+    height: 65px;
+  }
+}
